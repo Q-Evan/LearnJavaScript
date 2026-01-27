@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>输入和输出语法</title>
+</head>
+<body>
+  
+  <script>
+    // 输出内容
+    // 1_1. 向文档中输出内容
+    // 下面这句话将直接写入在 body 标签内部，但不被任何标签包裹
+    document.write('你好，这是一段输出的内容')
+    // 1_2. 在 body 标签内部插入一个 h1 标签
+    document.write('<h1>一级标题</h1>')
+
+    // 2. 在控制台输出一些内容（调试信息）
+    console.log('Debug Log Info: xxxx')
+
+    // 3. alert() 调出警告框
+    // alert('这是一些警告/提示信息')
+
+    // 输入内容
+    prompt('请输入您的姓名:')
+    prompt('请输入您的年龄:')
+  </script>
+</body>
+</html>
